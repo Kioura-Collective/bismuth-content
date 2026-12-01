@@ -402,11 +402,11 @@
   "title": "Release Candidate: Trim Everywhere, Lattice Preview and Clearer Panels",
   "builds": "Build 146",
   "date": "21 November 2026",
-  "summary": "The first candidate for the App Store: Trim works on every copy of a pattern, Lattice can be previewed for 5 minutes, the puck can be resized, and labels stay readable on glass. This build behaves exactly as the App Store edition.",
+  "summary": "The first candidate for the App Store: Trim works on every copy of a pattern, Lattice could be previewed for 5 minutes (removed in Build 159), the puck can be resized, and labels stay readable on glass. This build behaves exactly as the App Store edition.",
   "new": [
    [
-    "Preview Lattice",
-    "Lattice joins the tools you can try for 5 minutes before unlocking. It opens straight away when the Preview starts."
+    "Preview Lattice (Removed)",
+    "Removed in Build 159: there is no timed preview. A Bismuth Pro tool in the free edition opens the unlock offer. Before, Lattice could be tried for 5 minutes before unlocking."
    ],
    [
     "Puck Size",
@@ -503,18 +503,18 @@
   ]
  },
  {
-  "title": "Ready for the App Store: Free Edition and Preview",
+  "title": "Ready for the App Store: Free Edition",
   "builds": "Build 144",
   "date": "21 November 2026",
-  "summary": "The free edition and Bismuth Pro are set for the first App Store release, and free users can try a Full drawing tool for 5 minutes before unlocking it.",
+  "summary": "The free edition and Bismuth Pro are set for the first App Store release, and free users could try a Full drawing tool for 5 minutes before unlocking it (removed in Build 159).",
   "new": [
    [
-    "Preview a Full Tool",
-    "In the free edition, picking a Bismuth Pro tool shows a short offer. Tap Preview for 5 Minutes to draw with it for real; a bar at the top shows the time left and an Unlock button. Each tool can be previewed once a day, and what you draw stays."
+    "Preview a Full Tool (Removed)",
+    "Removed in Build 159: there is no timed preview. A Bismuth Pro tool in the free edition opens the unlock offer. Before, Preview for 5 Minutes let free users draw with a Pro tool for a few minutes, once a day."
    ],
    [
     "Bismuth Pro Lesson",
-    "Learn, Start Here: what the free edition holds, how Preview works and how to restore the purchase."
+    "Learn, Start Here: what the free edition holds and how to restore the purchase. (Its Preview part was removed in Build 159.)"
    ]
   ],
   "improved": [
