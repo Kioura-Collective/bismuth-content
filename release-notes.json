@@ -1,5 +1,43 @@
 [
  {
+  "title": "Fill on Dense Patterns, Clearer Free Edition",
+  "builds": "Build 160",
+  "date": "30 November 2026",
+  "summary": "Fill now works on pattern wallpapers too detailed to fill before, warnings sit where you can see them, and Pro tools are marked in the free edition.",
+  "improved": [
+   [
+    "Fill on Dense Patterns",
+    "Tapping a shape in a busy wallpaper now fills that shape and every copy of it, instead of saying the drawing is too complex. Tap each shape you want; dragging across a very dense pattern asks you to tap instead."
+   ],
+   [
+    "Warnings",
+    "Messages such as the fill warning now show below the top bar, clear of the tool settings."
+   ],
+   [
+    "Bismuth Pro in the Free Edition",
+    "Pro tools and panels show dimmed with a small lock, so it is clear what is part of Pro. Tapping one still shows what it does and how to unlock it."
+   ]
+  ]
+ },
+ {
+  "title": "Release Candidate: Free or Pro for Testers, Cleaner Icons",
+  "builds": "Builds 158 and 159",
+  "date": "30 November 2026",
+  "summary": "TestFlight testers can now use Bismuth as the free edition or with Bismuth Pro, without any developer settings, and the app icons are simpler.",
+  "new": [
+   [
+    "Free or Pro for Testers",
+    "TestFlight builds start with everything open. Preferences > Bismuth Pro > Testing As switches to the free edition, exactly as App Store users get it before they buy. Unlock brings Pro back, and testers are never charged."
+   ]
+  ],
+  "improved": [
+   [
+    "App Icons",
+    "Free is the main icon now, and the Founder Edition icon no longer has a ribbon. The Preview icon is gone."
+   ]
+  ]
+ },
+ {
   "title": "One Fill Tool, Smoother Lines, Panels That Close the Same Way",
   "builds": "Build 157",
   "date": "26 November 2026",
@@ -156,8 +194,8 @@
     "Across the Page shows its colours while you draw; the line stays even like the Liner; Colour Runs have icons."
    ],
    [
-    "Vector Liner Edits",
-    "Editing a Vector Liner line with the Curve Pen keeps its pressure and taper."
+    "Vector Brush Edits",
+    "Editing a Vector Brush line with the Curve Pen keeps its pressure and taper."
    ]
   ],
   "fixed": [
@@ -303,7 +341,7 @@
   "title": "Tester Build of Release Candidate 2",
   "builds": "Build 148",
   "date": "21 November 2026",
-  "summary": "The same app as build 147, built for testing. Testers get the App Store version's tools, with Bismuth Full open; tap the build number in Preferences, About five times for the Developer options.",
+  "summary": "The same app as build 147, built for testing. Testers get the App Store version's tools, with Bismuth Pro open; tap the build number in Preferences, About five times for the Developer options.",
   "new": [],
   "improved": [
    [
@@ -400,7 +438,7 @@
    ],
    [
     "Choose Your App Icon",
-    "Preview, Free and, with Bismuth Full, the Full icon in black glass. Loupe has Change App Icon too."
+    "Preview, Free and, with Bismuth Pro, the Full icon in black glass. Loupe has Change App Icon too."
    ],
    [
     "One Pattern Switch",
@@ -448,21 +486,21 @@
   "title": "Ready for the App Store: Free Edition and Preview",
   "builds": "Build 144",
   "date": "21 November 2026",
-  "summary": "The free edition and Bismuth Full are set for the first App Store release, and free users can try a Full drawing tool for 5 minutes before unlocking it.",
+  "summary": "The free edition and Bismuth Pro are set for the first App Store release, and free users can try a Full drawing tool for 5 minutes before unlocking it.",
   "new": [
    [
     "Preview a Full Tool",
-    "In the free edition, picking a Bismuth Full tool shows a short offer. Tap Preview for 5 Minutes to draw with it for real; a bar at the top shows the time left and an Unlock button. Each tool can be previewed once a day, and what you draw stays."
+    "In the free edition, picking a Bismuth Pro tool shows a short offer. Tap Preview for 5 Minutes to draw with it for real; a bar at the top shows the time left and an Unlock button. Each tool can be previewed once a day, and what you draw stays."
    ],
    [
-    "Bismuth Full Lesson",
+    "Bismuth Pro Lesson",
     "Learn, Start Here: what the free edition holds, how Preview works and how to restore the purchase."
    ]
   ],
   "improved": [
    [
     "What Is Free and What Is Full",
-    "Symmetry with no limits, the Pattern Gallery, the everyday brushes, Fill and up to three layers are free. Constructions, My Patterns, Gradient Fill and Fill Through Outlines, Offset, Dashes, Simplify and Convert are now part of Bismuth Full. Test builds still open everything."
+    "Symmetry with no limits, the Pattern Gallery, the everyday brushes, Fill and up to three layers are free. Constructions, My Patterns, Gradient Fill and Fill Through Outlines, Offset, Dashes, Simplify and Convert are now part of Bismuth Pro. Test builds still open everything."
    ],
    [
     "Menus With Icons",
@@ -1352,7 +1390,7 @@
     "Choose the rings, arcs and tools the radial menu shows, its size and its opening animation, with a live preview."
    ],
    [
-    "Bismuth Full",
+    "Bismuth Pro",
     "One purchase unlocks everything, with no subscription; see your edition and restore a purchase in Preferences."
    ],
    [
