@@ -1,5 +1,25 @@
 [
  {
+  "title": "New Icons and Bismuth's Own Website",
+  "builds": "Build 161",
+  "date": "30 November 2026",
+  "summary": "The Founder Edition and Free icons have a new look, and Privacy and Support now open Bismuth's own website.",
+  "improved": [
+   [
+    "Founder Edition Icon",
+    "A soft pearl-gray ground with the crystal in deep navy, so it stands out on any wallpaper. Founder Edition is for everyone who tests Bismuth on TestFlight."
+   ],
+   [
+    "Free Icon",
+    "The free icon now sits on the same dark ground as the Pro icon, with the crystal's colours glowing."
+   ],
+   [
+    "Website",
+    "Privacy and Support in Preferences now open bismuth.kioura.dev, which also has a Field Guide to every lesson and the latest release notes."
+   ]
+  ]
+ },
+ {
   "title": "Fill on Dense Patterns, Clearer Free Edition",
   "builds": "Build 160",
   "date": "30 November 2026",
