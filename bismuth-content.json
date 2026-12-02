@@ -1,5 +1,5 @@
 {
- "version": 1796189268,
+ "version": 1796192894,
  "lessons": [
   {
    "id": "radial-menu",
@@ -1736,7 +1736,7 @@
   {
    "id": "gradient-recolour",
    "title": "Recolour With a Gradient",
-   "summary": "Give lasso-selected lines the Gradient Liner's colours, start to end.",
+   "summary": "Give lassoed lines and shapes one gradient across the whole page.",
    "icon": "paintbrush.pointed",
    "category": "Drawing",
    "addedIn": 182,
@@ -1744,18 +1744,42 @@
    "revision": 136,
    "steps": [
     {
-     "title": "Choose the Gradient",
-     "text": "Pick the Gradient Liner and set its colours in its bar. Recolour uses that same gradient."
+     "title": "Select",
+     "text": "Pick the Lasso and loop around the lines or shapes. Pattern copies change with them."
     },
     {
-     "title": "Select Lines",
-     "text": "Pick the Lasso and loop around one or more lines. Pattern copies change with them."
+     "title": "Open Recolour",
+     "text": "Tap the colour dot on the selection bar. The Recolour bar opens under it, with Solid and Gradient."
     },
     {
-     "title": "Recolour",
-     "text": "Tap More on the selection bar, then Recolour With Gradient. Each line runs from the first colour at its start to the last at its end. One Undo takes it back."
+     "title": "Gradient",
+     "text": "Tap Gradient. The selection takes one gradient across the page, as if drawn with the Gradient Liner Across the Page. Change its colours and direction in the panel; one Undo takes it all back. Done closes the bar."
     }
    ]
+  },
+  {
+   "id": "edit-gradient-fill",
+   "title": "Change a Gradient Fill",
+   "summary": "Reopen a gradient you already laid and change its colours, type or direction.",
+   "icon": "square.lefthalf.filled",
+   "category": "Drawing",
+   "addedIn": 184,
+   "minBuild": 184,
+   "steps": [
+    {
+     "title": "Select the Fill",
+     "text": "Pick the Lasso and loop around the gradient fill, for example a background on its own layer."
+    },
+    {
+     "title": "Edit Gradient",
+     "text": "Tap Edit Gradient on the selection bar. The gradient editor opens with the fill's own colours."
+    },
+    {
+     "title": "Change It",
+     "text": "Change the colours, pick Linear or Radial, or turn the direction. The fill follows as you go, and one Undo takes all of it back."
+    }
+   ],
+   "revision": 162
   }
  ],
  "news": [],
