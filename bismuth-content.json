@@ -1,5 +1,5 @@
 {
- "version": 1796207354,
+ "version": 1796231367,
  "lessons": [
   {
    "id": "radial-menu",
@@ -1849,8 +1849,8 @@
    "detail": "In the New Drawing sheet, tapping the Width or Height box after switching Units to in can close the app.",
    "workaround": "Pick a preset such as Letter or Tabloid, or set the size in mm or px.",
    "since": 115,
-   "state": "open",
-   "fixedIn": null
+   "state": "fixed",
+   "fixedIn": 162
   }
  ]
 }
