@@ -1,5 +1,5 @@
 {
- "version": 1796192894,
+ "version": 1796196513,
  "lessons": [
   {
    "id": "radial-menu",
@@ -1777,6 +1777,35 @@
     {
      "title": "Change It",
      "text": "Change the colours, pick Linear or Radial, or turn the direction. The fill follows as you go, and one Undo takes all of it back."
+    }
+   ],
+   "revision": 162
+  },
+  {
+   "id": "select-ring",
+   "feature": "selectRing",
+   "title": "Draw in One Ring of Tiles",
+   "summary": "Pick a ring of wallpaper tiles and new lines go only there.",
+   "icon": "circle.hexagongrid",
+   "category": "Patterns",
+   "addedIn": 166,
+   "minBuild": 166,
+   "steps": [
+    {
+     "title": "Turn On a Wallpaper",
+     "text": "Open Pattern and turn on Wallpaper, for example a Hex Grid. Fade with Shrink Across Pattern spreads the outer tiles apart, which leaves room inside them.",
+     "target": "learn.pattern",
+     "callout": "Pattern"
+    },
+    {
+     "title": "Pick a Ring",
+     "text": "Tap Pick Ring on the Ring bar, then tap a tile. Circles mark every tile in that ring, counted out from the middle tile. Minus and plus step one ring in or out.",
+     "target": "learn.selectRing",
+     "callout": "Pick Ring"
+    },
+    {
+     "title": "Draw Inside It",
+     "text": "Draw in any circled tile and the line repeats only in that ring. Tap All Tiles to draw in every tile again. Lines you drew before stay as they are."
     }
    ],
    "revision": 162
