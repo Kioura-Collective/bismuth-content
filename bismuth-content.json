@@ -1,5 +1,5 @@
 {
- "version": 1796185647,
+ "version": 1796189268,
  "lessons": [
   {
    "id": "radial-menu",
@@ -761,7 +761,7 @@
     },
     {
      "title": "Edit on Page",
-     "text": "Edit on Page, at the bottom, unlocks the guides so you can move and turn them. The panel stays beside the page while you do.",
+     "text": "Edit on Page, under the pattern pictures, unlocks the guides so you can move and turn them. The panel stays beside the page while you do.",
      "target": "learn.editOnPage",
      "callout": "Edit on Page"
     },
@@ -822,7 +822,7 @@
     },
     {
      "title": "Edit on Page",
-     "text": "Tap Edit on Page at the bottom of the panel. Drawing pauses so you can set up your guides without making a mark.",
+     "text": "Tap Edit on Page, under the pattern pictures at the top of the panel. Drawing pauses so you can set up your guides without making a mark.",
      "open": "pattern",
      "target": "learn.editOnPage",
      "callout": "Edit on Page",
@@ -1732,6 +1732,30 @@
     }
    ],
    "revision": 162
+  },
+  {
+   "id": "gradient-recolour",
+   "title": "Recolour With a Gradient",
+   "summary": "Give lasso-selected lines the Gradient Liner's colours, start to end.",
+   "icon": "paintbrush.pointed",
+   "category": "Drawing",
+   "addedIn": 182,
+   "minBuild": 182,
+   "revision": 136,
+   "steps": [
+    {
+     "title": "Choose the Gradient",
+     "text": "Pick the Gradient Liner and set its colours in its bar. Recolour uses that same gradient."
+    },
+    {
+     "title": "Select Lines",
+     "text": "Pick the Lasso and loop around one or more lines. Pattern copies change with them."
+    },
+    {
+     "title": "Recolour",
+     "text": "Tap More on the selection bar, then Recolour With Gradient. Each line runs from the first colour at its start to the last at its end. One Undo takes it back."
+    }
+   ]
   }
  ],
  "news": [],
