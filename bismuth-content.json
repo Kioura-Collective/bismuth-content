@@ -1,5 +1,5 @@
 {
- "version": 1796332338,
+ "version": 1796333025,
  "lessons": [
   {
    "id": "radial-menu",
@@ -28,7 +28,7 @@
      "opened": "Radial Menu in this list sets what it shows, how large it is and which tools stay on it. Finish closes Preferences."
     }
    ],
-   "revision": 162
+   "revision": 171
   },
   {
    "id": "same-gestures",
@@ -61,7 +61,7 @@
      "text": "Lattice, the 3D body, Print Stencil's preview, feedback screenshots and On a Photo use the same gestures, wherever they make sense."
     }
    ],
-   "revision": 162
+   "revision": 171
   },
   {
    "id": "background",
@@ -79,7 +79,7 @@
      "opened": "Choose Background in this list to pick a living background. Finish closes Preferences."
     }
    ],
-   "revision": 162
+   "revision": 171
   },
   {
    "id": "widgets",
@@ -126,7 +126,7 @@
      "text": "Drawing names and pictures on Recent Drawings are hidden while your iPad is locked."
     }
    ],
-   "revision": 162
+   "revision": 171
   },
   {
    "id": "symmetry",
@@ -196,7 +196,7 @@
      "callout": "Touch Puck"
     }
    ],
-   "revision": 162
+   "revision": 171
   },
   {
    "id": "trim",
@@ -257,7 +257,7 @@
      "text": "One undo brings back everything the loop removed."
     }
    ],
-   "revision": 162
+   "revision": 171
   },
   {
    "id": "join-ends",
@@ -319,7 +319,7 @@
      "text": "Lasso a curved line, tap More in the bar, then Mirror Curve, to do the same later. Tap Deselect, then one Undo takes it back."
     }
    ],
-   "revision": 162
+   "revision": 171
   },
   {
    "id": "offset-line",
@@ -385,7 +385,7 @@
      "text": "The pattern is fitted to the line, so it starts and ends on a whole dash and a closed outline meets itself evenly. One Undo brings the line back."
     }
    ],
-   "revision": 162
+   "revision": 171
   },
   {
    "id": "repeat-copy",
@@ -415,7 +415,7 @@
      "text": "Tap Done, or just keep drawing. Each copy is one Undo."
     }
    ],
-   "revision": 162
+   "revision": 171
   },
   {
    "id": "motif-along-a-line",
@@ -444,7 +444,7 @@
      "text": "End your line where it began and the copies spread evenly all the way round. Follow the Line turns each copy to match the line; switch it off to keep them upright. One Undo removes the whole set."
     }
    ],
-   "revision": 162
+   "revision": 171
   },
   {
    "id": "lattice-colour",
@@ -535,7 +535,7 @@
      "text": "Hold Clean Joins or Close My Line on the radial menu to switch Close My Line off, or to change how near you need to finish."
     }
    ],
-   "revision": 162
+   "revision": 171
   },
   {
    "id": "steady-lines",
@@ -564,7 +564,7 @@
      "done": "draw"
     }
    ],
-   "revision": 162
+   "revision": 171
   },
   {
    "id": "fill-gaps",
@@ -595,7 +595,7 @@
      "draw": true
     }
    ],
-   "revision": 162
+   "revision": 171
   },
   {
    "id": "fill-through-outlines",
@@ -632,7 +632,7 @@
      "text": "Hold a layer in Layers and open Shapes and Lines. Simplify merges every fill with its outline; Convert to Shapes and Convert to Lines switch the whole layer between filled shapes and lines."
     }
    ],
-   "revision": 162
+   "revision": 171
   },
   {
    "id": "fill-small-gaps",
@@ -671,7 +671,7 @@
      "draw": true
     }
    ],
-   "revision": 162
+   "revision": 171
   },
   {
    "id": "drag-fill",
@@ -699,7 +699,7 @@
      "text": "Tap more shapes to fill them with the same colour."
     }
    ],
-   "revision": 162
+   "revision": 171
   },
   {
    "id": "export-layers",
@@ -725,7 +725,7 @@
      "text": "PSD gives one pixel layer per Bismuth layer, with its name and opacity, plus a Paper layer you can hide. It takes a few seconds to prepare."
     }
    ],
-   "revision": 162
+   "revision": 171
   },
   {
    "id": "pattern-panel",
@@ -867,7 +867,7 @@
      "opened": "Choose Drawing in this list, then scroll to History. Done closes Preferences."
     }
    ],
-   "revision": 162
+   "revision": 171
   },
   {
    "id": "gradient-fill",
@@ -954,7 +954,7 @@
      "opened": "The preview shows only what the clip keeps. Dotted lines are one of the line styles you can print. Finish closes this panel."
     }
    ],
-   "revision": 162
+   "revision": 171
   },
   {
    "id": "mask-pattern",
@@ -994,7 +994,7 @@
      "done": "draw"
     }
    ],
-   "revision": 162
+   "revision": 171
   },
   {
    "id": "print-stencil",
@@ -1017,7 +1017,7 @@
      "text": "Set the width on skin, switch on Mirror for Transfer if you need it, and check the preview before printing."
     }
    ],
-   "revision": 162
+   "revision": 171
   },
   {
    "id": "stencil-marks",
@@ -1045,7 +1045,7 @@
      "text": "Smallest Gap sets how close lines may sit. A warning under the preview tells you when gaps may close up as the tattoo heals. The count is an estimate."
     }
    ],
-   "revision": 162
+   "revision": 171
   },
   {
    "id": "feedback-mode",
@@ -1118,7 +1118,7 @@
      "opened": "Choose Paper, Colour, Gradient, Texture or Picture. Textures have Size, Grit and Strength; a gradient has handles to drag, tap or add. Exports keep the page as a Paper layer."
     }
    ],
-   "revision": 162
+   "revision": 171
   },
   {
    "id": "text-tool",
@@ -1164,7 +1164,7 @@
      "text": "Create Outlines turns text into plain shapes: filled text becomes one shape, Outline text a line round each letter. It also works on text you select with the lasso."
     }
    ],
-   "revision": 162
+   "revision": 171
   },
   {
    "id": "eyedropper",
@@ -1226,7 +1226,7 @@
      "text": "Each setting has one name, icon and colour on the radial menu, in the stroke panel and in Preferences."
     }
    ],
-   "revision": 162
+   "revision": 171
   },
   {
    "id": "loupe",
@@ -1261,7 +1261,7 @@
      "text": "Put Loupe on the radial menu's Halo with Edit Halo. With a keyboard, Command-K opens it ready to type. The up and down arrows move through the list, Return runs the highlighted row (or the top match), and Escape closes it."
     }
    ],
-   "revision": 162
+   "revision": 171
   },
   {
    "id": "my-patterns",
@@ -1290,7 +1290,7 @@
      "text": "Your patterns stay first in See All under My Patterns, in every drawing, and in Loupe's Use a Pattern list."
     }
    ],
-   "revision": 162
+   "revision": 171
   },
   {
    "id": "snap-adjust",
@@ -1327,7 +1327,7 @@
      "draw": true
     }
    ],
-   "revision": 162
+   "revision": 171
   },
   {
    "id": "gallery-size",
@@ -1409,7 +1409,7 @@
      "text": "The bookmark at the top saves this lattice to My Lattices (long press its card to rename or remove it). Reset takes the shape back to one plain ring and keeps your colours."
     }
    ],
-   "revision": 162
+   "revision": 171
   },
   {
    "id": "layer-groups",
@@ -1437,7 +1437,7 @@
      "text": "Tap the row to fold the group to one line. Long press it to rename it or ungroup it. Every one of these undoes with a two-finger tap."
     }
    ],
-   "revision": 162
+   "revision": 171
   },
   {
    "id": "tool-settings-bar",
@@ -1463,7 +1463,7 @@
      "tool": "lasso"
     }
    ],
-   "revision": 162
+   "revision": 171
   },
   {
    "id": "puck-buttons",
@@ -1489,7 +1489,7 @@
      "text": "Under Size, Puck Size, Halo Distance and Button Size work together, so the buttons never crowd the puck. Reset Puck Size puts them back."
     }
    ],
-   "revision": 162
+   "revision": 171
   },
   {
    "id": "photo-and-scan",
@@ -1515,7 +1515,7 @@
      "text": "Tap Review: turn the scan to check it, fill gaps, set Smoothness, or Scan More for a spot. Save Scan opens it in the 3D Body Preview, and with Clients on you choose who it is for."
     }
    ],
-   "revision": 162
+   "revision": 171
   },
   {
    "id": "clients",
@@ -1561,7 +1561,7 @@
      "text": "Tap a scan to open it in 3D. The … button renames it, moves it to another project or deletes it. Deleting always asks first."
     }
    ],
-   "revision": 162
+   "revision": 171
   },
   {
    "id": "arch-ring",
@@ -1651,7 +1651,7 @@
      "text": "Use as Motif moves the selection onto its own layer and makes it a motif, ready to stamp. Lift to a New Layer only moves it, so you can work on it alone."
     }
    ],
-   "revision": 162
+   "revision": 171
   },
   {
    "id": "top-bar-motifs-constructions",
@@ -1677,7 +1677,7 @@
      "text": "Both dock, fold and pin like Pattern and Lattice: drag the tab on top to move one."
     }
    ],
-   "revision": 162
+   "revision": 171
   },
   {
    "id": "magic-wand",
@@ -1703,7 +1703,7 @@
      "text": "On the selection bar, tap Add and then tap or loop more pieces to join them; Remove takes them away. New starts again."
     }
    ],
-   "revision": 162
+   "revision": 171
   },
   {
    "id": "edit-curve-points",
@@ -1731,7 +1731,7 @@
      "text": "Tap an empty spot on the page to finish. Lines drawn with the Vector Brush reopen the same way."
     }
    ],
-   "revision": 162
+   "revision": 171
   },
   {
    "id": "gradient-recolour",
@@ -1779,7 +1779,7 @@
      "text": "Change the colours, pick Linear or Radial, or turn the direction. The fill follows as you go, and one Undo takes all of it back."
     }
    ],
-   "revision": 162
+   "revision": 171
   },
   {
    "id": "select-ring",
@@ -1808,18 +1808,49 @@
      "text": "Draw in any circled tile and the line repeats only in that ring. Tap All Tiles to draw in every tile again. Lines you drew before stay as they are."
     }
    ],
-   "revision": 162
+   "revision": 171
+  },
+  {
+   "id": "kumiko",
+   "feature": "kumiko",
+   "title": "Kumiko Lattice Patterns",
+   "summary": "Lay a Japanese lattice over the whole page as clean vector strips.",
+   "icon": "triangle",
+   "category": "Patterns",
+   "addedIn": 200,
+   "minBuild": 200,
+   "steps": [
+    {
+     "title": "Open Kumiko",
+     "text": "Tap Kumiko in the top bar, beside Constructions. The pattern shows over the page while the panel is open.",
+     "target": "learn.kumiko",
+     "callout": "Kumiko"
+    },
+    {
+     "title": "Pick the Cells",
+     "text": "Choose Triangles or Squares, then a pattern for each kind of cell: Asanoha, Kikkō, Shippō circles and more. Different picks for up and down triangles weave new patterns."
+    },
+    {
+     "title": "Size, Strip and Depth",
+     "text": "Size sets the cells, Strip the width of the wood, Depth adds a shadow under every strip. Turn rotates the whole lattice."
+    },
+    {
+     "title": "Place It",
+     "text": "Tap Place. The lattice goes on a new layer in your current colour, as vector lines you can recolour, trim or erase."
+    }
+   ],
+   "revision": 171
   }
  ],
  "news": [],
  "update": {
-  "build": 162
+  "build": 171
  },
  "knownIssues": [
   {
    "id": "stencil-masks",
    "title": "Masks Can Look Confusing in Print Stencil",
-   "detail": "Masks can show unexpected marks in the Print Stencil preview. A full review of masks is planned.",
+   "detail": "Masks can show unexpected marks in the Print Stencil preview.",
    "workaround": "Clipping works as expected and can often be used instead.",
    "since": 126,
    "state": "open",
@@ -1850,7 +1881,7 @@
    "workaround": "Pick a preset such as Letter or Tabloid, or set the size in mm or px.",
    "since": 115,
    "state": "fixed",
-   "fixedIn": 162
+   "fixedIn": 171
   }
  ]
 }

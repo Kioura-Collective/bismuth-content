@@ -1,13 +1,59 @@
 [
  {
+  "title": "Big Fills Without the Wait, My Patterns, Triangle Grid",
+  "builds": "Builds 162 to 171",
+  "date": "3 December 2026",
+  "summary": "Large fills no longer freeze the page, My Patterns can be named and replaced, and the Triangle Grid, Kumiko and Select Ring arrive for testers.",
+  "new": [
+   [
+    "My Patterns",
+    "Save a pattern as new with its own name, replace one you have edited, or rename it. The Fade is saved with the pattern."
+   ],
+   [
+    "Triangle Grid",
+    "A true equilateral triangle wallpaper, with up and down triangles. Experimental."
+   ],
+   [
+    "Kumiko",
+    "Japanese lattice patterns drawn as even vector strips, with their own tool in the top bar. Experimental, for testers."
+   ],
+   [
+    "Select Ring",
+    "Pick one ring of tiles and new lines go only there, while the other guides dim. Experimental, for testers."
+   ]
+  ],
+  "improved": [
+   [
+    "Big Fills",
+    "A loop fill or Fill Through across a busy drawing now works in the background with “Filling…” showing, instead of freezing the page."
+   ],
+   [
+    "Fill on Patterns",
+    "Fill copies land in the right tile with rings and Fade, and fills meet cleanly under thin lines. Fill Through leaves repeated pattern lines as lines."
+   ],
+   [
+    "Reduce Motion",
+    "With Reduce Motion on in Settings, the background, pulses and launch animation stay still."
+   ],
+   [
+    "VoiceOver",
+    "Icon-only buttons such as Back, Close and the eyedropper now say what they do."
+   ],
+   [
+    "App Icon Names",
+    "The app icon choices have simpler names."
+   ]
+  ]
+ },
+ {
   "title": "New Icons and Bismuth's Own Website",
   "builds": "Build 161",
   "date": "30 November 2026",
-  "summary": "The Founder Edition and Free icons have a new look, and Privacy and Support now open Bismuth's own website.",
+  "summary": "The app icons have a new look, and Privacy and Support now open Bismuth's own website.",
   "improved": [
    [
-    "Founder Edition Icon",
-    "A soft pearl-gray ground with the crystal in deep navy, so it stands out on any wallpaper. Founder Edition is for everyone who tests Bismuth on TestFlight."
+    "App Icons",
+    "The app icons have a new look, and the crystal stands out more clearly on any wallpaper."
    ],
    [
     "Free Icon",
@@ -53,7 +99,7 @@
   "improved": [
    [
     "App Icons",
-    "Free is the main icon now, and the Founder Edition icon no longer has a ribbon. The Preview icon is gone."
+    "Free is the main icon now, and the icons no longer have a ribbon. The Preview icon is gone."
    ]
   ]
  },
@@ -447,15 +493,11 @@
   ]
  },
  {
-  "title": "Founder Edition, New Icons and One Pattern Switch",
+  "title": "New Icons and One Pattern Switch",
   "builds": "Build 145",
   "date": "21 November 2026",
-  "summary": "New icons to choose from, a Founder Edition icon for everyone who helped shape Bismuth before launch, one switch for every pattern, and construction lines that come out fine.",
+  "summary": "New icons to choose from, one switch for every pattern, and construction lines that come out fine.",
   "new": [
-   [
-    "Founder Edition Icon",
-    "Thank you for testing Bismuth. Preferences, Appearance, App Icon has a Founder Edition icon that stays yours when Bismuth reaches the App Store."
-   ],
    [
     "Choose Your App Icon",
     "Preview, Free and, with Bismuth Pro, the Full icon in black glass. Loupe has Change App Icon too."
@@ -1209,14 +1251,14 @@
   ]
  },
  {
-  "title": "Your Choice on AI",
+  "title": "Your Choice on Feedback",
   "builds": "Build 125",
   "date": "18 November 2026",
-  "summary": "You now decide each time whether Claude may read the feedback you send.",
+  "summary": "Test versions only: you decide each time whether your feedback email may be read with help from an AI assistant. The app itself contains no AI.",
   "new": [
    [
-    "Let Claude Read This Feedback",
-    "A switch on the send screen, off by default. Leave it off and your email is marked so Claude does not read it."
+    "A Choice on Each Email",
+    "Test versions only: a switch on the send screen, off by default. Leave it off and nobody uses AI to read that email."
    ]
   ],
   "improved": [
